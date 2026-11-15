@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-11-08",
-  "total": 2627,
+  "as_of": "2026-11-15",
+  "total": 2630,
   "sectors": {
-    "jewish": 1893,
+    "jewish": 1895,
     "palestinian": 413,
-    "infra": 173,
+    "infra": 174,
     "unknown": 148
   },
   "approved": {
-    "jewish": 1321,
+    "jewish": 1327,
     "palestinian": 121
   },
   "rate": {
-    "jewish": 69.8,
+    "jewish": 70.0,
     "palestinian": 29.3
   },
   "units": {
@@ -20,7 +20,7 @@
     "palestinian": 104
   },
   "units_appr": {
-    "jewish": 60592,
+    "jewish": 61525,
     "palestinian": 0
   },
   "units_unverified": {
@@ -32,7 +32,7 @@
     "palestinian": 0
   },
   "units_unverified_label": "מספר מבא\"ת, לא נבדק מול ההוראות",
-  "geocoded": 2605,
+  "geocoded": 2606,
   "by_year": [
     {
       "y": "2015",
@@ -78,37 +78,37 @@
     },
     {
       "y": "2022",
-      "t": 94,
-      "j": 75,
+      "t": 93,
+      "j": 74,
       "p": 10
     },
     {
       "y": "2023",
-      "t": 119,
-      "j": 108,
+      "t": 116,
+      "j": 105,
       "p": 6
     },
     {
       "y": "2024",
-      "t": 129,
-      "j": 116,
+      "t": 127,
+      "j": 115,
       "p": 5
     },
     {
       "y": "2025",
-      "t": 341,
-      "j": 317,
+      "t": 339,
+      "j": 315,
       "p": 5
     },
     {
       "y": "2026",
-      "t": 185,
-      "j": 175,
+      "t": 196,
+      "j": 184,
       "p": 0
     }
   ],
   "mapyear": {
     "year": "2026",
-    "count": 163
+    "count": 166
   }
 }
