@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-22T05:40:04Z",
-  "total_plans": 2632,
-  "geocoded": 2607,
-  "curated_map_plans": 171,
+  "generated_at": "2026-11-29T05:40:03Z",
+  "total_plans": 2642,
+  "geocoded": 2609,
+  "curated_map_plans": 174,
   "regul_plans": 172,
-  "excluded_infra": 174,
+  "excluded_infra": 176,
   "excluded_unknown": 148,
   "sector_final_approval": {
     "jewish": {
-      "plans": 1897,
-      "approve_rate": 70.1,
+      "plans": 1905,
+      "approve_rate": 70.0,
       "units_in_plans": 117503,
-      "units_approved": 61971
+      "units_approved": 61972
     },
     "palestinian": {
       "plans": 413,
@@ -22,10 +22,10 @@
   },
   "sector_wide_approval": {
     "jewish": {
-      "plans": 1897,
-      "approve_rate": 71.4,
+      "plans": 1905,
+      "approve_rate": 71.3,
       "units_in_plans": 117503,
-      "units_approved": 64965
+      "units_approved": 64966
     },
     "palestinian": {
       "plans": 413,
@@ -297,7 +297,7 @@
     },
     {
       "year": "2017",
-      "plans": 101,
+      "plans": 100,
       "units": 1977,
       "jewish": 79,
       "palestinian": 7
@@ -360,23 +360,23 @@
     },
     {
       "year": "2026",
-      "plans": 202,
+      "plans": 213,
       "units": 17554,
-      "jewish": 190,
+      "jewish": 198,
       "palestinian": 0
     }
   ],
   "status_by_sector": [
     {
       "status": "אישור",
-      "jewish": 1329,
+      "jewish": 1333,
       "palestinian": 121,
-      "jewish_units": 61971,
+      "jewish_units": 61972,
       "palestinian_units": 0
     },
     {
       "status": "בבדיקה תכנונית",
-      "jewish": 241,
+      "jewish": 249,
       "palestinian": 118,
       "jewish_units": 22856,
       "palestinian_units": 0
@@ -397,16 +397,16 @@
     },
     {
       "status": "במילוי תנאים להפקדה",
-      "jewish": 69,
+      "jewish": 68,
       "palestinian": 24,
       "jewish_units": 9394,
       "palestinian_units": 0
     },
     {
       "status": "הפקדה להתנגדויות/השגות",
-      "jewish": 42,
+      "jewish": 39,
       "palestinian": 5,
-      "jewish_units": 2846,
+      "jewish_units": 2845,
       "palestinian_units": 0
     },
     {
@@ -469,7 +469,7 @@
     },
     {
       "category": "(none)",
-      "plans": 73,
+      "plans": 83,
       "units": 0
     },
     {
@@ -491,12 +491,12 @@
   "regul_share_pct": 6.5,
   "overlay_counts": {
     "area_c": {
-      "plans_inside": 2036,
+      "plans_inside": 2038,
       "units_inside": 113028,
       "pct_of_geocoded": 78.1
     },
     "state_land": {
-      "plans_inside": 954,
+      "plans_inside": 955,
       "units_inside": 62445,
       "pct_of_geocoded": 36.6
     },
@@ -511,7 +511,7 @@
       "pct_of_geocoded": 0.8
     }
   },
-  "geocoded_basis": 2607,
+  "geocoded_basis": 2609,
   "quarantined": 0,
   "units_unverified_plans": 86
 }
