@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T05:40:03Z",
-  "total_plans": 2642,
+  "generated_at": "2026-12-13T05:40:03Z",
+  "total_plans": 2644,
   "geocoded": 2609,
-  "curated_map_plans": 174,
+  "curated_map_plans": 175,
   "regul_plans": 172,
   "excluded_infra": 176,
   "excluded_unknown": 148,
   "sector_final_approval": {
     "jewish": {
-      "plans": 1905,
+      "plans": 1907,
       "approve_rate": 70.0,
       "units_in_plans": 117503,
-      "units_approved": 61972
+      "units_approved": 62055
     },
     "palestinian": {
       "plans": 413,
@@ -22,10 +22,10 @@
   },
   "sector_wide_approval": {
     "jewish": {
-      "plans": 1905,
+      "plans": 1907,
       "approve_rate": 71.3,
       "units_in_plans": 117503,
-      "units_approved": 64966
+      "units_approved": 65049
     },
     "palestinian": {
       "plans": 413,
@@ -353,30 +353,30 @@
     },
     {
       "year": "2025",
-      "plans": 337,
+      "plans": 336,
       "units": 45031,
-      "jewish": 314,
+      "jewish": 313,
       "palestinian": 5
     },
     {
       "year": "2026",
-      "plans": 219,
+      "plans": 222,
       "units": 17554,
-      "jewish": 203,
+      "jewish": 206,
       "palestinian": 0
     }
   ],
   "status_by_sector": [
     {
       "status": "אישור",
-      "jewish": 1333,
+      "jewish": 1335,
       "palestinian": 121,
-      "jewish_units": 61972,
+      "jewish_units": 62055,
       "palestinian_units": 0
     },
     {
       "status": "בבדיקה תכנונית",
-      "jewish": 245,
+      "jewish": 244,
       "palestinian": 118,
       "jewish_units": 22856,
       "palestinian_units": 0
@@ -390,7 +390,7 @@
     },
     {
       "status": "בבדיקת תנאי סף",
-      "jewish": 9,
+      "jewish": 11,
       "palestinian": 102,
       "jewish_units": 213,
       "palestinian_units": 0
@@ -418,9 +418,9 @@
     },
     {
       "status": "בהליך אישור",
-      "jewish": 12,
+      "jewish": 11,
       "palestinian": 11,
-      "jewish_units": 623,
+      "jewish_units": 540,
       "palestinian_units": 0
     },
     {
@@ -469,7 +469,7 @@
     },
     {
       "category": "(none)",
-      "plans": 83,
+      "plans": 85,
       "units": 0
     },
     {
